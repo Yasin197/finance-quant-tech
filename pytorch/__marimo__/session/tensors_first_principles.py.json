@@ -1,0 +1,443 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "6f6d20b8572cc5ddb00a39fa2ce0ca97",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "NUQl",
+      "code_hash": "c3df2a00e31308c0bda8f5ef4671609d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "2.15.0+cpu\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "iskL",
+      "code_hash": "314b9825cfd61e80135d41ff4b1dc054",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor(5.)</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "gnbj",
+      "code_hash": "cf0edcf36ea0a39d5a180838d4b7c791",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>0</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "UAZd",
+      "code_hash": "989871b678ff21a4d38b13c280a7b440",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([ 1.,  3.,  2., 10.])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "zRRW",
+      "code_hash": "deeeb2fbad0823f65f308c91e3243510",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>torch.Size([4])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "zDeb",
+      "code_hash": "7231f9b08272ef7bd3a6981bff0c45e8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([[ 1.5000,  3.0000,  2.0000, 10.0000],\n        [ 2.0000,  4.0000,  3.0000,  5.0000],\n        [ 1.0000,  2.0000,  1.0000, 20.0000]])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "YjvG",
+      "code_hash": "c5fb0b1528c3f66423a3e93a214bb732",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>torch.Size([3, 224, 224])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xUAJ",
+      "code_hash": "688e6f81094246830447b2853bb1a89b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>torch.Size([32, 3, 224, 224])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bfBU",
+      "code_hash": "3393449583067a33bdc35d63ce2c5559",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>torch.Size([8, 3, 16, 224, 224])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "eFDK",
+      "code_hash": "32220db1e1d89a6a4fad08b5ea790de1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"built-in-functions-for-creating-tensors\">built in functions for creating tensors</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "TjOZ",
+      "code_hash": "40ad5339b98e6c0e72acc96798eea0d1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([[0., 0., 0., 0.],\n        [0., 0., 0., 0.],\n        [0., 0., 0., 0.]])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "udlb",
+      "code_hash": "17b5a3f6873aaaa1df5cd2830281fffc",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([[1., 1., 1.],\n        [1., 1., 1.]])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "IkAk",
+      "code_hash": "cc7c55e21d204cf626e28f3f1597486d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([[0.8617, 0.6144, 0.3758],\n        [0.2544, 0.8828, 0.7433],\n        [0.8234, 0.9940, 0.8390]])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "cOcm",
+      "code_hash": "e510178a54137d2a0d0988f5a84585d8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([[1.0000e+00, 3.6013e-43],\n        [0.0000e+00, 0.0000e+00]])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "ixkf",
+      "code_hash": "0c1f85cf53783cd7027c8f1237ea5476",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([10, 20, 30])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AmFH",
+      "code_hash": "c6aefecda4d2de2065e16f2d9dd50e61",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>tensor([[1, 2, 3],\n        [4, 5, 6]])</pre>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "qBpk",
+      "code_hash": "c98de0df96f2846ac0faf4721dbb212d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"useful-tensor-metadata\">useful tensor metadata</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "KQkf",
+      "code_hash": "b525dbdd66824390345677b739bbd158",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "shape:  torch.Size([2, 3])\nsize:  torch.Size([2, 3])\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "QCXW",
+      "code_hash": "7e60e77bcc37f0476699a1b597e1a6e9",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "ndim:  2\nnumel:  6\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "vbyH",
+      "code_hash": "546b0cc93134e2e840368ffbf42b3051",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "dtype:  torch.float32\ndevice:  cpu\nrequires_grad:  False\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "ylyL",
+      "code_hash": "3d4c2a0797458574bdfb622563405795",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "f32:  torch.float32\nf64:  torch.float64\nf16:  torch.float16\nbf16:  torch.bfloat16\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "fJEX",
+      "code_hash": "85faba9868d5638c209a321326e568c8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "labels dtype:  torch.int64\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "RLce",
+      "code_hash": "ad91fe70e5beb4678d1bd678a1365379",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "mask dtype:  torch.bool\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "mpDe",
+      "code_hash": "b525dc5a334eb9c72b0dbb157534edc7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "original:  torch.float32\nconverted:  torch.int64 tensor([1, 2, 3])\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "DpQe",
+      "code_hash": "3b70ab0c3d4979f1ef1947be9e667cf1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "AVuT",
+      "code_hash": "577cf3e45b37bb035b55a29764d20cb8",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "features dtype:  torch.float32\nlabels dtype:  torch.int64\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "NhgX",
+      "code_hash": "e4240e47ab0dfc421d38a17d99c18ab1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "greyscale\ntorch.Size([1, 28, 28])\n3\n784\ntorch.float32\n\nrgb_batch\ntorch.Size([16, 3, 64, 64])\n4\n196608\ntorch.float32\n\nlabels\ntorch.Size([16])\n1\n16\ntorch.int64\n\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}

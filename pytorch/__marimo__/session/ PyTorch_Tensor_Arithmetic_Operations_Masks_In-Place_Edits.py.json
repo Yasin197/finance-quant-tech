@@ -1,0 +1,143 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.1",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "dfc99dedf15f926c04d831cad1e5635b",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ul>\n<li>master element-wise arithmetic, comparison filtering, value clamping, and reduction operations in PyTorch</li>\n<li>filter tensors with boolean masks</li>\n<li>understand why inplace edits can break training loops</li>\n<li>extract class predictions and confidence scores using tensor reductions like argmax, max, sum, and mean</li>\n<li>we dive into PyTorch's automatic differentiation engine to reveal how in-place operations mutate memory addresses, corrupt computation graphs, and trigger autograd RuntimeError failures during backward passes</li>\n</ul>\n<span class=\"paragraph\">\u2726 How do element-wise operations differ from matrix multiplication in PyTorch?\n\u2726 Why do in-place tensor operations break autograd gradient tracking during training?\n\u2726 How can boolean masks filter high-confidence tensor scores without Python loops?\n\u2726 What is the proper way to extract predictions using argmax and max along dimension axes?</span>\n<ul>\n<li>what is reverse-mode automatic differentiation (vector-Jacobian products)</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "dd3b715af157d44c928067ebbd2c2407",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">Given a tensor of shape (6, 4) \u2014 six samples, four classes \u2014 write three lines of code:</span>\n<ol>\n<li>Predicted class per sample using argmax.</li>\n<li>Confidence score per sample using max.</li>\n<li>The count of samples where the confidence exceeds 3.0 using a comparison and sum.</li>\n</ol></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": null,
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
